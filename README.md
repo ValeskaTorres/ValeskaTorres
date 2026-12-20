@@ -1,92 +1,105 @@
+# Olá, eu sou a Valeska Torres 👋
+
+**Português** · [English](#english)
+
+### Analista de Dados | Business Intelligence | Qualidade de Dados | SQL | IA Generativa
+
+Há mais de 7 anos trabalho com informação, pesquisa e qualidade de dados. Hoje coordeno a
+inteligência de dados de pesquisas e auditorias do setor educacional: valido e limpo as bases,
+padronizo o fluxo de revisão e automatizo a produção de relatórios com IA generativa.
+
+Venho da **Biblioteconomia**, e isso muda a forma como eu trato dados: metadados, padronização,
+taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de livros.
+
+## 🚀 Projetos em destaque
+
+| Projeto | O que mostra |
+|---|---|
+| [survey-data-quality-pipeline](https://github.com/ValeskaTorres/survey-data-quality-pipeline) | Auditoria, regras de qualidade e modelo em estrela (Python, SQL) |
+| [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Tarja automática de dados pessoais em imagens (Python, Tesseract) |
+| [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Limpeza e análise de uma pesquisa com 147 escolas (pandas, matplotlib) |
+| [ai-assisted-data-workflows](https://github.com/ValeskaTorres/ai-assisted-data-workflows) | Fluxos com IA que reduziram o preparo de relatórios de ~4 h para ~1 h |
+| **Observa Brasil** | 18 milhões de registros do ENEM, 429 mil do Censo Escolar e 5.570 registros do IBGE em dashboards de Power BI |
+
+## 🧭 Trajetória
+
+- **Inteligência de dados em pesquisa educacional** — qualidade de dados, automação com IA e relatórios para clientes
+- **Bootcamp de Análise de Dados (Generation Brasil)** — Python, SQL, Power BI, estatística e modelagem de dados
+- **Gestão da informação em projeto federal** — bases e indicadores de monitoramento e avaliação em 47 centros comunitários, com mais de 4.500 beneficiários
+- **Editora** — metadados e catalogação de cerca de 100 livros por ano
+- **Logística** — coleta, conferência e validação de dados operacionais
+
+## 🛠️ Ferramentas
+
+🐍 Python · 🗄️ SQL · 📊 Excel e Google Sheets (avançado) · 📈 Power BI · ⚙️ Google Apps Script · 🤖 Claude, ChatGPT e Gemini · 🔀 Git e GitHub
+
+**Processos:** ETL · limpeza e validação de dados · governança de dados · modelagem dimensional · análise exploratória · visualização · proteção de dados pessoais · taxonomia e normalização
+
+## 🎓 Formação
+
+- **Bacharelado em Biblioteconomia** — UNIRIO
+- **Bootcamp de Análise de Dados** — Generation Brasil
+- Introdução à Ciência de Dados · Python Básico
+
+## 🌎 Idiomas
+
+🇧🇷 Português — nativo · 🇺🇸 Inglês — profissional
+
+## 📫 Contato
+
+💼 [LinkedIn](https://www.linkedin.com/in/valeska-torres)
+
+---
+
+<a id="english"></a>
+
 # Hi, I'm Valeska Torres 👋
 
-### Data Analyst | Business Intelligence Analyst | Information Scientist | Librarian
+[Português](#olá-eu-sou-a-valeska-torres-) · **English**
 
-I work at the intersection of **data, technology and information science**, combining analytical skills with expertise in information management, research and knowledge organization.
+### Data Analyst | Business Intelligence | Data Quality | SQL | Generative AI
 
-My background in Information Science allows me to approach data not only from a technical perspective, but also from the perspective of **how information is collected, organized, analyzed and transformed into knowledge**.
+For 7+ years I have worked with information, research and data quality. Today I lead data
+intelligence for education-sector surveys and audits: I validate and clean datasets, standardize
+the review workflow and automate report production with generative AI.
 
----
+My background is in **Library Science**, and it shapes how I handle data: metadata,
+standardization, taxonomy and traceability have been part of my work since cataloging books.
 
-## 🔎 Areas of Expertise
+## 🚀 Featured projects
 
-* Data Analysis
-* Business Intelligence
-* Information Science
-* Information Management
-* Data & Research
-* Data Visualization
-* ETL & Data Transformation
-* Knowledge Management
+| Project | What it shows |
+|---|---|
+| [survey-data-quality-pipeline](https://github.com/ValeskaTorres/survey-data-quality-pipeline) | Data audit, quality rules and star schema (Python, SQL) |
+| [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Automatic redaction of personal data in images (Python, Tesseract) |
+| [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Cleaning and analysis of a survey covering 147 schools (pandas, matplotlib) |
+| [ai-assisted-data-workflows](https://github.com/ValeskaTorres/ai-assisted-data-workflows) | AI workflows that cut report prep from ~4 h to ~1 h |
+| **Observa Brasil** | 18M ENEM records, 429K School Census records and 5,570 IBGE records in Power BI dashboards |
 
----
+## 🧭 Career path
 
-## 🛠️ Technologies
+- **Data intelligence in education research** — data quality, AI automation and client reports
+- **Data Analytics bootcamp (Generation Brasil)** — Python, SQL, Power BI, statistics and data modeling
+- **Information management in a federal program** — datasets and M&E indicators across 47 community centers serving 4,500+ people
+- **Publishing** — metadata and cataloging for ~100 books a year
+- **Logistics** — collecting, checking and validating operational data
 
-**Data & Analytics**
+## 🛠️ Toolbox
 
-🐍 Python · 🗄️ SQL · 📊 Excel · 📈 Power BI
+🐍 Python · 🗄️ SQL · 📊 Excel & Google Sheets (advanced) · 📈 Power BI · ⚙️ Google Apps Script · 🤖 Claude, ChatGPT & Gemini · 🔀 Git & GitHub
 
-**Data Processes**
+**Processes:** ETL · data cleaning & validation · data governance · dimensional modeling · EDA · data visualization · personal data protection · taxonomy & normalization
 
-ETL · Data Cleaning · Data Transformation · Exploratory Data Analysis · Data Visualization
+## 🎓 Education
 
----
-
-## 🚀 Featured Project
-
-### Observa Brasil
-
-A data analytics project focused on identifying opportunities for technological infrastructure investment in Brazilian education.
-
-The project integrates data from **ENEM, Censo Escolar and IBGE**, using ETL processes and analytical dashboards to investigate educational infrastructure, regional characteristics and student performance.
-
-**Tools:** Python · SQL · Power BI · ETL
-
----
-
-## 🎓 Academic Background
-
-### Information Science — UNIRIO
-
-My academic background in Information Science provides a foundation in:
-
-* Information organization
-* Research
-* Data and information analysis
-* Knowledge management
-* Information retrieval
-
-This interdisciplinary background connects my work as an **Information Scientist and Librarian** with my development as a **Data Analyst and Business Intelligence Analyst**.
-
----
-
-## 📊 Currently Developing
-
-* Data Analytics
-* Business Intelligence
-* Python for Data Analysis
-* SQL
-* Power BI
-* Data Engineering fundamentals
-* Artificial Intelligence
-* Data Warehousing
-* Data Lakes
-
----
+- **B.A. in Library Science** — UNIRIO (Federal University of the State of Rio de Janeiro)
+- **Data Analytics Bootcamp** — Generation Brasil
+- Introduction to Data Science · Python Basics
 
 ## 🌎 Languages
 
-🇧🇷 Portuguese — Native
-🇺🇸 English — Intermediate
+🇧🇷 Portuguese — native · 🇺🇸 English — professional working proficiency
 
----
+## 📫 Contact
 
-## 📫 Connect With Me
-
-💼 LinkedIn
-💻 GitHub
-
----
-
-⭐ Explore my repositories to see my projects in *Data Analytics, Business Intelligence and Information Science*.
+💼 [LinkedIn](https://www.linkedin.com/in/valeska-torres)
