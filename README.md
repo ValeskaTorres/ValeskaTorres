@@ -19,7 +19,7 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 | [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Tarja automática de dados pessoais em imagens (Python, Tesseract) |
 | [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Limpeza e análise de uma pesquisa com 147 escolas (pandas, matplotlib) |
 | [ai-assisted-data-workflows](https://github.com/ValeskaTorres/ai-assisted-data-workflows) | Fluxos com IA que reduziram o preparo de relatórios de ~4 h para ~1 h |
-| **Observa Brasil** | 18 milhões de registros do ENEM, 429 mil do Censo Escolar e 5.570 registros do IBGE em dashboards de Power BI |
+| [Observa Brasil](https://github.com/ValeskaTorres/Observa_Brasil) | 18 milhões de registros do ENEM, 429 mil do Censo Escolar e 5.570 registros do IBGE em dashboards de Power BI |
 
 ## 🧭 Trajetória
 
@@ -74,7 +74,7 @@ standardization, taxonomy and traceability have been part of my work since catal
 | [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Automatic redaction of personal data in images (Python, Tesseract) |
 | [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Cleaning and analysis of a survey covering 147 schools (pandas, matplotlib) |
 | [ai-assisted-data-workflows](https://github.com/ValeskaTorres/ai-assisted-data-workflows) | AI workflows that cut report prep from ~4 h to ~1 h |
-| **Observa Brasil** | 18M ENEM records, 429K School Census records and 5,570 IBGE records in Power BI dashboards |
+| [Observa Brasil](https://github.com/ValeskaTorres/Observa_Brasil) | 18M ENEM records, 429K School Census records and 5,570 IBGE records in Power BI dashboards |
 
 ## 🧭 Career path
 
