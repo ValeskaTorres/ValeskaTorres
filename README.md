@@ -39,7 +39,6 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 
 - **Bacharelado em Biblioteconomia** — UNIRIO
 - **Bootcamp de Análise de Dados** — Generation Brasil
-- Introdução à Ciência de Dados · Python Básico
 
 ## 🌎 Idiomas
 
@@ -94,7 +93,6 @@ standardization, taxonomy and traceability have been part of my work since catal
 
 - **B.A. in Library Science** — UNIRIO (Federal University of the State of Rio de Janeiro)
 - **Data Analytics Bootcamp** — Generation Brasil
-- Introduction to Data Science · Python Basics
 
 ## 🌎 Languages
 
