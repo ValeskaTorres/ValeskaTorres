@@ -1,4 +1,4 @@
-# Olá, eu sou a Valeska Torres 👋
+# Olá, eu sou a Valeska Angelo 👋
 
 **Português** · [English](#english)
 
@@ -52,7 +52,7 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 
 <a id="english"></a>
 
-# Hi, I'm Valeska Torres 👋
+# Hi, I'm Valeska Angelo 👋
 
 [Português](#olá-eu-sou-a-valeska-torres-) · **English**
 
