@@ -46,7 +46,7 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 
 ## 📫 Contato
 
-💼 [LinkedIn](https://www.linkedin.com/in/valeska-torres)
+💼 [LinkedIn](https://www.linkedin.com/in/valeska-angelo)
 
 ---
 
@@ -100,4 +100,4 @@ standardization, taxonomy and traceability have been part of my work since catal
 
 ## 📫 Contact
 
-💼 [LinkedIn](https://www.linkedin.com/in/valeska-torres)
+💼 [LinkedIn](https://www.linkedin.com/in/valeska-angelo)
