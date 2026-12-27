@@ -16,12 +16,12 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 | Projeto | O que mostra |
 |---|---|
 | [survey-data-quality-pipeline](https://github.com/ValeskaTorres/survey-data-quality-pipeline) | Auditoria, regras de qualidade e modelo em estrela (Python, SQL) |
-| [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Tarja automática de dados pessoais em imagens (Python, Tesseract) |
 | [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Limpeza e classificação de uma pesquisa com escolas (pandas, matplotlib) |
-| [hashtech-sales-agents-skills](https://github.com/ValeskaTorres/hashtech-sales-agents-skills) | Agentes e skills do Claude Code em pipeline de análise de vendas: perfilamento, gráficos e relatório executivo (Python) |
-| [climaview-weather-app](https://github.com/ValeskaTorres/climaview-weather-app) | App de previsão do tempo em JavaScript puro, construído em fases a partir de PRD e plano com IA |
-| [pulse-ia-monitoring-skill](https://github.com/ValeskaTorres/pulse-ia-monitoring-skill) | Skill que coleta, cura e traduz notícias de IA em um painel HTML (Python) |
+| [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Tarja automática de dados pessoais em imagens (Python, Tesseract) |
 | [Observa Brasil](https://github.com/ValeskaTorres/Observa_Brasil) | 18 milhões de registros do ENEM, 429 mil do Censo Escolar e 5.570 registros do IBGE em dashboards de Power BI |
+| [hashtech-sales-agents-skills](https://github.com/ValeskaTorres/hashtech-sales-agents-skills) | Agentes e skills do Claude Code em pipeline de análise de vendas: perfilamento, gráficos e relatório executivo (Python) |
+| [pulse-ia-monitoring-skill](https://github.com/ValeskaTorres/pulse-ia-monitoring-skill) | Skill que coleta, cura e traduz notícias de IA em um painel HTML (Python) |
+| [climaview-weather-app](https://github.com/ValeskaTorres/climaview-weather-app) | App de previsão do tempo em JavaScript puro, construído em fases a partir de PRD e plano com IA |
 
 ## 🧭 Trajetória
 
@@ -72,12 +72,12 @@ standardization, taxonomy and traceability have been part of my work since catal
 | Project | What it shows |
 |---|---|
 | [survey-data-quality-pipeline](https://github.com/ValeskaTorres/survey-data-quality-pipeline) | Data audit, quality rules and star schema (Python, SQL) |
-| [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Automatic redaction of personal data in images (Python, Tesseract) |
 | [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Cleaning and classification of a school survey (pandas, matplotlib) |
-| [hashtech-sales-agents-skills](https://github.com/ValeskaTorres/hashtech-sales-agents-skills) | Claude Code agents and skills in a sales analysis pipeline: profiling, charts and executive report (Python) |
-| [climaview-weather-app](https://github.com/ValeskaTorres/climaview-weather-app) | Weather app in plain JavaScript, built in phases from a PRD and an AI-assisted plan |
-| [pulse-ia-monitoring-skill](https://github.com/ValeskaTorres/pulse-ia-monitoring-skill) | Skill that collects, curates and translates AI news into an HTML dashboard (Python) |
+| [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Automatic redaction of personal data in images (Python, Tesseract) |
 | [Observa Brasil](https://github.com/ValeskaTorres/Observa_Brasil) | 18M ENEM records, 429K School Census records and 5,570 IBGE records in Power BI dashboards |
+| [hashtech-sales-agents-skills](https://github.com/ValeskaTorres/hashtech-sales-agents-skills) | Claude Code agents and skills in a sales analysis pipeline: profiling, charts and executive report (Python) |
+| [pulse-ia-monitoring-skill](https://github.com/ValeskaTorres/pulse-ia-monitoring-skill) | Skill that collects, curates and translates AI news into an HTML dashboard (Python) |
+| [climaview-weather-app](https://github.com/ValeskaTorres/climaview-weather-app) | Weather app in plain JavaScript, built in phases from a PRD and an AI-assisted plan |
 
 ## 🧭 Career path
 
