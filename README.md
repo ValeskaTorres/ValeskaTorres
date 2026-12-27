@@ -39,7 +39,7 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 
 ## 🎓 Formação
 
-- **Bacharelado em Biblioteconomia** — UNIRIO
+- **Bacharelado em Biblioteconomia** — Universidade Federal do Estado do Rio de Janeiro (UNIRIO)
 - **Bootcamp de Análise de Dados** — Generation Brasil
 
 ## 🌎 Idiomas
