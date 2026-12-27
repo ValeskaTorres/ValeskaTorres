@@ -95,7 +95,7 @@ standardization, taxonomy and traceability have been part of my work since catal
 
 ## 🎓 Education
 
-- **Bacharelado em Biblioteconomia** — UNIRIO (Universidade Federal do Estado do Rio de Janeiro)
+- **Bachelor's Degree in Library Science** — Universidade Federal do Estado do Rio de Janeiro (UNIRIO)
 - **Data Analytics Bootcamp** — Generation Brasil
 
 ## 🌎 Languages
