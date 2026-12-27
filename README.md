@@ -18,7 +18,6 @@ taxonomia e rastreabilidade fazem parte do meu trabalho desde a catalogação de
 | [survey-data-quality-pipeline](https://github.com/ValeskaTorres/survey-data-quality-pipeline) | Auditoria, regras de qualidade e modelo em estrela (Python, SQL) |
 | [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Tarja automática de dados pessoais em imagens (Python, Tesseract) |
 | [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Limpeza e classificação de uma pesquisa com escolas (pandas, matplotlib) |
-| [ai-assisted-data-workflows](https://github.com/ValeskaTorres/ai-assisted-data-workflows) | Boas práticas, governança e prompts para fluxos de dados com IA |
 | [hashtech-sales-agents-skills](https://github.com/ValeskaTorres/hashtech-sales-agents-skills) | Agentes e skills do Claude Code em pipeline de análise de vendas: perfilamento, gráficos e relatório executivo (Python) |
 | [climaview-weather-app](https://github.com/ValeskaTorres/climaview-weather-app) | App de previsão do tempo em JavaScript puro, construído em fases a partir de PRD e plano com IA |
 | [pulse-ia-monitoring-skill](https://github.com/ValeskaTorres/pulse-ia-monitoring-skill) | Skill que coleta, cura e traduz notícias de IA em um painel HTML (Python) |
@@ -75,7 +74,6 @@ standardization, taxonomy and traceability have been part of my work since catal
 | [survey-data-quality-pipeline](https://github.com/ValeskaTorres/survey-data-quality-pipeline) | Data audit, quality rules and star schema (Python, SQL) |
 | [pii-redaction-ocr](https://github.com/ValeskaTorres/pii-redaction-ocr) | Automatic redaction of personal data in images (Python, Tesseract) |
 | [bilingual-education-survey-analysis](https://github.com/ValeskaTorres/bilingual-education-survey-analysis) | Cleaning and classification of a school survey (pandas, matplotlib) |
-| [ai-assisted-data-workflows](https://github.com/ValeskaTorres/ai-assisted-data-workflows) | Good practices, governance and prompts for AI data workflows |
 | [hashtech-sales-agents-skills](https://github.com/ValeskaTorres/hashtech-sales-agents-skills) | Claude Code agents and skills in a sales analysis pipeline: profiling, charts and executive report (Python) |
 | [climaview-weather-app](https://github.com/ValeskaTorres/climaview-weather-app) | Weather app in plain JavaScript, built in phases from a PRD and an AI-assisted plan |
 | [pulse-ia-monitoring-skill](https://github.com/ValeskaTorres/pulse-ia-monitoring-skill) | Skill that collects, curates and translates AI news into an HTML dashboard (Python) |
